@@ -1,0 +1,4 @@
+pytest
+httpx
+-r requirements.txt
+-r bulut/requirements.txt

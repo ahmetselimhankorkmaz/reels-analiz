@@ -1,0 +1,7 @@
+huggingface_hub
+yt-dlp
+faster-whisper
+scenedetect>=0.7
+opencv-python
+imageio-ffmpeg
+numpy
